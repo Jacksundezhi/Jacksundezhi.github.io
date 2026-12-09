@@ -75,6 +75,12 @@ redirect_from:
 
 <div class="timeline-list compact-news">
   <article class="timeline-item">
+    <span class="timeline-date">9 Dec 2026</span>
+    <div>
+      <h3>One paper accepted at IEEE T-MRB</h3>
+    </div>
+  </article>
+  <article class="timeline-item">
     <span class="timeline-date">Oct 2026</span>
     <div>
       <h3>Two papers accepted at ROBIO</h3>

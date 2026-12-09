@@ -14,6 +14,14 @@ author_profile: true
 <div class="timeline-list">
 
 <article class="timeline-item">
+  <span class="timeline-date">9 Dec 2026</span>
+  <div>
+    <h3>One paper accepted at IEEE T-MRB</h3>
+    <p class="timeline-meta">IEEE Transactions on Medical Robotics and Bionics</p>
+  </div>
+</article>
+
+<article class="timeline-item">
   <span class="timeline-date">Oct 2026</span>
   <div>
     <h3>Two papers accepted at ROBIO</h3>
